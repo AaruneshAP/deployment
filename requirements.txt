@@ -1,6 +1,8 @@
+# Pinning NumPy to a version compatible with spaCy 3.x
+numpy<2.0.0
 streamlit
 pandas
-spacy
+spacy==3.7.5
 nltk
 pdfplumber
 docx2txt
